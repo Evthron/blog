@@ -22,7 +22,7 @@ Although it's considered outdated , the support for the modern temporal class is
 month starts from zero , ends at eleven
 
 ### GMT
-Greenwich mean time (= UTC+0)
+Greenwich mean time (roughly equal to UTC+0)
 
 ## timezone handling 
 Z in the time stamp means Zero.
@@ -103,6 +103,12 @@ When returning an object, you need to add an extra pair of brackets
 
 In curly braces, you must explicitly return something
 
+
+
+2026-10-28
+# default param
+
+you can set default function parameters. Only when the arguments passed in is `undefined` or omitted , default value will be used , but not when null is passed in.
 
 
 # event listener

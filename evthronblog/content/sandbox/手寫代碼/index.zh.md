@@ -2,7 +2,7 @@
 title: "手寫代碼"
 description: 
 date: 2026-10-27
-lastmod: 2026-10-28T22:46:44+08:00
+lastmod: 2026-10-31T13:29:08+08:00
 image: 
 categories: sandbox
 tags: ['coding']
@@ -23,3 +23,5 @@ comments: true
 能不能保證讀取的順序正確？要自己排一次序嗎？
 是一次讀取存在內存裏面，還是動態加載？
 沒有用户交互的文件夾，需要這樣提防開發者出錯嗎？
+
+

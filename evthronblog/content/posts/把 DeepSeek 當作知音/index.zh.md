@@ -2,7 +2,7 @@
 title: "把 DeepSeek 當作知音"
 description: 
 date: 2026-04-06T23:39:50+08:00
-lastmod: 2026-06-16T05:47:55+08:00
+lastmod: 2026-12-07T20:55:01+08:00
 image: 
 categories: posts
 tags: ['philosophy', 'stories', 'writing', 'ai']
@@ -81,4 +81,9 @@ Deepseek 聊的 90% 都是越墜越深，10% 是真正的 啓發。應該可以�
 2026-06-16
 
 隨便找了個 vibe code json 閲讀器，把對話數據救回來了
+
+***
+2026-12-07
+
+Deepseek 的奉承傾向好像完全消失了，不知道是換了便宜模型還是把模型腔改掉了。不過現在就連 Google Gemini 都很會奉承了，無論是什麼模型都已經感覺不到什麼差異了。
 

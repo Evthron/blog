@@ -22,7 +22,7 @@ Although it's considered outdated , the support for the modern temporal class is
 month starts from zero , ends at eleven
 
 ### GMT
-Greenwich mean time (= UTC+0)
+Greenwich mean time (roughly equal to UTC+0)
 
 ## timezone handling 
 Z in the time stamp means Zero.
