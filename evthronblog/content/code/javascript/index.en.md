@@ -117,8 +117,30 @@ get the element from the event
 (e) => {e.target}
 
 ## Event delagtion
-- don't add the event listener to all the child element
-- bubble up and handle in the parent element
+- don't add the event listener to all the child element.
+- we can wait for event naturally bubbles up, then the parent element can have a event handler to handle the event.  
+
+
+## what e?
+```javascript
+myElement.addEventListener("click", (e) => {
+  console.log(e.target);
+});
+```
+When I think of event handlers , I thought the function function inside the curly braces will run automatically, but where does the `e` came from? This is especially confusing when the function is defined as an event handler.
+
+```javascript
+myElement.addEventListener("click", handleClickEvent(e));
+
+function handleClickEvent(e){
+  console.log(e.target);
+}
+```
+this looks like it should work right?
+
+Arrow function makes a function look like procedural code, but this is merely an illusion.
+Callback function is another confusing term too, because all functions passed as parameters is for callbacks.
+
 
 # Query selector
 `getElementByClassName` returns a `HTMLElementCollection`.
