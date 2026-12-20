@@ -1,8 +1,8 @@
 ---
 title: "javascript"
 description: 
-date: 2025-08-10T18:41:48+08:00
-lastmod: 2025-08-10T18:41:48+08:00
+date: 2025-08-10T19:40:46+08:00
+lastmod: 2025-08-10T19:40:46+08:00
 image: 
 categories: 
 tags: 

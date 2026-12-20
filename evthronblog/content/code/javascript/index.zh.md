@@ -1,8 +1,8 @@
 ---
 title: "javascript"
 description: 
-date: 2025-08-10T18:41:48+08:00
-lastmod: 2025-08-10T18:41:48+08:00
+date: 2025-08-10T19:40:46+08:00
+lastmod: 2025-08-10T19:40:46+08:00
 image: 
 categories: 
 tags: 
@@ -39,6 +39,15 @@ When passing an ISO date string to date constructor:
 > new Date("2026-07-27")
 2026-07-27T00:00:00.000Z
 ```
+
+
+# Event Delegation
+在 Electron 裏面，用 event delegation 處理 API 呼叫的時候很不方便，似乎瀏覽器根本不是為此而設的；child Element 發出的 Event 不包含 parent  Element 的訊息，所以更上層的 grandparent Element 無法只從 child element event 獲得 API 所需要的參數。
+
+譬如有一個從數據庫讀取的列表，每個項目可以按垃圾桶鍵刪除。使用 event delegation 的做法是，整個列表會處理列表項和垃圾桶鍵產生的 event。
+問題是，刪除鍵只是一個 icon button，似乎不應該不會儲存呼叫 API 所需要的數據；提供足夠的數據，就需要寫入 custom attribute 或者自定 custom event。明明每個列表項是有充足數據的，但刪除鍵本身發出的 Event 卻無法獲取這些數據，結果沒有辦法在不重複數據的情況下實現 event delegation.
+
+MDN 上，Event Delegation 是很簡單的啊？e.target 就是發出 Event 的物件， e.currentTarget 就是處理 Event 的物件；這些就是回應事件所需要的一切物件。因為在純粹的文檔操作環境裏面都是要操作 DOM Node 本身的：修改大小、顏色和文字；刪除和增加 Node；不會需要 Node 儲存額外的數據，也不用呼叫 API。
 
 
 # Map
